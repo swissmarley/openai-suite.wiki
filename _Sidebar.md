@@ -8,6 +8,6 @@
 
 - [**Contributing**](#Contributing)
 
-- [**Usage**](#Usage)
+- [**License**](#License)
 
 
