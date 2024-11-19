@@ -1,0 +1,1 @@
+<img src="https://github.com/swissmarley/openai-suite/blob/main/static/powered-by-openai-badge-filled-on-light.svg" alt="banner" width="200"  />
