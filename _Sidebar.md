@@ -3,9 +3,9 @@
 - [**Features**](#Features)
   - [*ChatGPT*](#ChatGPT)
   - [*Vision Image Analysis*](#Vision-Image-Analysis)
-  - [*Image Generation*](#Image-Generation)
-  - [*Text to Audio*](#Text-to-Audio)
-  - [*Audio to Text*](#Audio-to-Text)
+  - [*Image Generation*](#Image-Generation-from-Text)
+  - [*Text to Audio*](#Generate-Audio-from-Text)
+  - [*Audio to Text*](#Audio-to-Text-Transcription)
   - [*Image Inpainting*](#Image-Inpainting)
 
 - [**Getting Started**](#Getting-Started)
