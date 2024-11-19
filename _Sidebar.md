@@ -1,11 +1,11 @@
 - [**Home**](#home)
 
-- [**Features**](#features)
+- [**Features**](#Features)
 
-- [**Getting Started**](#getting-started)
+- [**Getting Started**](#Getting-Started)
 
-- [**API Documentation**](#api-documentation)
+- [**API Documentation**](#API-Documentation)
 
-- [**Contributing**](#contributing)
+- [**Contributing**](#Contributing)
 
-- [**License**](#license)
+- [**License**](#License)
