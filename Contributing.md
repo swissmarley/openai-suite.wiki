@@ -1,4 +1,4 @@
-Contributing
+# Contributing
 
 We welcome contributions! To contribute:
 
