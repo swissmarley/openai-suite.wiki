@@ -2,12 +2,12 @@
 
 The application provides several endpoints to interact with the OpenAI API. Below are the primary endpoints and their descriptions:
 
-- Chat (/chat): Handles chat interactions.
-- Vision (/vision): Processes and analyzes images.
-- Generate Image (/generate-image): Creates images from text prompts.
-- Text to Audio (/text-to-audio): Converts text to audio.
-- Audio to Text (/audio-to-text): Transcribes audio files.
-- Inpainting (/inpainting): Inpaints missing parts of images.
+- **Chat** (`/chat`): Handles chat interactions.
+- **Vision** (`/vision`): Processes and analyzes images.
+- **Generate Image** (`/generate-image`): Creates images from text prompts.
+- **Text to Audio** (`/text-to-audio`): Converts text to audio.
+- **Audio to Text** (`/audio-to-text`): Transcribes audio files.
+- **Inpainting** (`/inpainting`): Inpaints missing parts of images.
 
 ## Example API Calls
 
